@@ -1,18 +1,18 @@
 # 📝 Publications 
 
-- ![](https://img.shields.io/badge/2026-C-green)  ***BIBM***. Length-Aligned Fine-Tuning of Genomic Language Models for Deletion Variant Pathogenicity Prediction, Zixuan Huang, Yuquan Le, Jiawei Wang, **Yaning Yang** *.
+- ![](https://img.shields.io/badge/2026-C-green)  ***BIBM***. Length-Aligned Fine-Tuning of Genomic Language Models for Deletion Variant Pathogenicity Prediction, Zixuan Huang, Yuquan Le, Jiawei Wang, **Yaning Yang***.
 
 - ![](https://img.shields.io/badge/2026-C-green)  ***BIBM***. TPVEPR: Relation-Aware Set Transformer for Tissue-Specific Promoter eQTL Prioritization, **Yaning Yang**, Yixin Peng, Yuquan Le, Jiawei Wang, Haitao Zou, Shaoliang Peng.
 
-- ![](https://img.shields.io/badge/2026-C-green)  ***BIBM***. Accelerating RNA m5C Site Detection through Resource-Aware Multi-Granularity Parallelism, Peiying Lin, **Yaning Yang** *.
+- ![](https://img.shields.io/badge/2026-C-green)  ***BIBM***. Accelerating RNA m5C Site Detection through Resource-Aware Multi-Granularity Parallelism, Peiying Lin, **Yaning Yang***.
 
 - ![](https://img.shields.io/badge/2026-J-blue)  ***Cancer Research***. [Pretreatment Histopathology-Based Tumor Microenvironment Modeling Predicts Treatment-Specific Objective Responses in Non-small Cell Lung Cancer](https://aacrjournals.org/cancerres/article-abstract/doi/10.1158/0008-5472.CAN-26-1365/790010/Pretreatment-Histopathology-Based-Tumor?redirectedFrom=fulltext), Liangrui Pan, Chenchen Nie, Delin Nie, Bin Xie, Qiya Song, Ling Xiao, Qiankun Li, Jiayu Qian, Fanghua Hu, Xiong Peng, **Yaning Yang**, Zhihong Chen, Xiang Wang, Qingchun Liang, Yang Liu, Desheng Xiao.
 
 - ![](https://img.shields.io/badge/2026-C-green)  ***SIGKDD***. [DeepTaxon: An Interpretable Retrieval-Augmented Multimodal Framework for Unified Species Identification and Discovery](https://dl.acm.org/doi/10.1145/3770855.3818997), Jiawei Wang, Ming Lei, **Yaning Yang**, Xinyan Lin, Yuquan Le, Qiwei Ma, Zhiwei Xu, Zheqi Lv, Yuchen Ang, Zhe Quan, Tat-Seng Chua.
 
-- ![](https://img.shields.io/badge/2026-C-green)  ***ICME***. [FusDrag: Offset Attention-Enhanced Multimodal Fusion for Vehicle Drag Prediction](https://ieeexplore.ieee.org/document/11791787), Dazheng Liu, Peng Zhang, Yueqing Wang, Yi Chen, Yushuang Liu, **Yaning Yang** *, Sheng Xiao, Shaoliang Peng.
+- ![](https://img.shields.io/badge/2026-C-green)  ***ICME***. [FusDrag: Offset Attention-Enhanced Multimodal Fusion for Vehicle Drag Prediction](https://ieeexplore.ieee.org/document/11791787), Dazheng Liu, Peng Zhang, Yueqing Wang, Yi Chen, Yushuang Liu, **Yaning Yang***, Sheng Xiao, Shaoliang Peng.
 
-- ![](https://img.shields.io/badge/2026-C-green)  ***IJCAI***. [STAMP: Multi‑pattern Attention‑aware Multiple Instance Learning for STAS Diagnosis in Multi‑center Histopathology Images](https://ijcai.org/proceedings/2026/822), Liangrui Pan, Xiaoyu Li, Chenchen Nie, **Yaning Yang** *, Shaoliang Peng.
+- ![](https://img.shields.io/badge/2026-C-green)  ***IJCAI***. [STAMP: Multi‑pattern Attention‑aware Multiple Instance Learning for STAS Diagnosis in Multi‑center Histopathology Images](https://ijcai.org/proceedings/2026/822), Liangrui Pan, Xiaoyu Li, Chenchen Nie, **Yaning Yang***, Shaoliang Peng.
   
 - ![](https://img.shields.io/badge/2025-C-green)  ***BIBM***. [MSI-GNN: A Graph Neural Network for Pathogenicity Prediction of Microsatellite Insertions](https://ieeexplore.ieee.org/abstract/document/11357143), **Yaning Yang**, Yadong Fan, Yue Liu, Liangrui Pan, Shaoliang Peng.
 
