@@ -15,13 +15,15 @@
 
 # 📚 Academic Services
 Conference / Journal Reviewer & Editorial Roles
+- Interdisciplinary Sciences: Computational Life Sciences · Youth Editorial Board Member
+- Nature communication
+- npj Digital Medicine
 - Communications Biology
+- Artificial Intelligence Review
 - Briefings in Bioinformatics
 - Bioinformatics
 - IEEE/ACM Transactions on Computational Biology and Bioinformatics
-- Scientific Reports
 - High Performance Computing and Communications (HPCC)
 - International Conference on Intelligent Computing (ICIC)
-- International Symposium on Bioinformatics Research and Applications (ISBRA)
+- International Symposium on Bioinformatics Research and Applications (ISBRA)· Program Committee Member
 - IEEE International Conference on Bioinformatics and Biomedicine (IEEE BIBM 2025) · Program Committee Member
-- Interdisciplinary Sciences: Computational Life Sciences · Youth Editorial Board Member
